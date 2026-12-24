@@ -1,0 +1,15 @@
+### Tạo sách mới
+POST http://localhost:8080/books
+Content-Type: application/json
+
+{
+  "authorId": 4,
+  "title": "Java Advanced",
+  "price": 450000
+}
+
+### Lấy danh sách sách
+GET http://localhost:8080/books
+
+### Lấy sách theo ID
+GET http://localhost:8080/books/1
